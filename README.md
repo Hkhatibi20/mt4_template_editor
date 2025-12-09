@@ -188,3 +188,4 @@ Built with:
 
 **Version**: 1.0.0  
 **Last Updated**: December 2025
+"# mt4_template_editor" 
